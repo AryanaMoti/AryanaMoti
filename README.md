@@ -1,4 +1,4 @@
-# Hi, I'm Aryana 👋
+# Hi, I'm Aryana Moti
 
 I'm a Computer Science student at the University of Surrey. I work in Python and Java, and I've spent a year tutoring maths one-to-one.
 
